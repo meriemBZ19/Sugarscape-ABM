@@ -138,6 +138,6 @@ These implementations demonstrate how individual agent decisions and interaction
 
 Developed as coursework for the **6COM2012 – Social and Collective Artificial Intelligence** module.
 
-**Author:** Meriem Boudebza  
+**Author:** Meriem Boudebza   BSc Computer Science (AI), SEGi University / University of Hertfordshire
 
 
