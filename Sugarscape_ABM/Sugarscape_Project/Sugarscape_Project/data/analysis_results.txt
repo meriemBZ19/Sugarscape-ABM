@@ -1,0 +1,37 @@
+SUMMARY (mean ± SD over repeated runs; ticks 200-300 averaged)
+                config  runs population        gini top10_share  mean_wealth median_wealth mean_vision mean_metabolism total_trades
+               A: Base    10     67 ± 4 0.37 ± 0.04 0.21 ± 0.02 383.5 ± 49.6  366.6 ± 75.8 3.79 ± 0.29     2.23 ± 0.17        0 ± 0
+      B: Repro + death    10  1351 ± 31 0.22 ± 0.01 0.19 ± 0.01   12.6 ± 1.4    11.4 ± 1.4 4.76 ± 0.55     1.01 ± 0.00        0 ± 0
+    C: B + inheritance    10  1425 ± 22 0.41 ± 0.01 0.32 ± 0.00   19.2 ± 2.0    12.5 ± 1.4 4.68 ± 0.51     1.01 ± 0.00        0 ± 0
+D: C + spice, no trade    10 1082 ± 225 0.42 ± 0.03 0.31 ± 0.02  77.9 ± 20.9   50.7 ± 13.9 4.39 ± 1.04     1.07 ± 0.09        0 ± 0
+          E: D + trade    10 1162 ± 152 0.42 ± 0.01 0.31 ± 0.01  65.1 ± 13.2    43.0 ± 9.0 4.48 ± 1.22     1.08 ± 0.08 34505 ± 5617
+
+WELCH T-TESTS
+gini         A: Base                  vs B: Repro + death         t =   11.06  p = 2.578e-07
+top10_share  A: Base                  vs B: Repro + death         t =    2.26  p = 0.04649
+population   A: Base                  vs B: Repro + death         t = -128.99  p = 1.767e-16
+mean_wealth  A: Base                  vs B: Repro + death         t =   23.66  p = 2.005e-09
+gini         B: Repro + death         vs C: B + inheritance       t =  -39.14  p = 5.122e-15
+top10_share  B: Repro + death         vs C: B + inheritance       t =  -51.70  p = 1.182e-18
+population   B: Repro + death         vs C: B + inheritance       t =   -6.12  p = 1.389e-05
+mean_wealth  B: Repro + death         vs C: B + inheritance       t =   -8.53  p = 2.781e-07
+gini         C: B + inheritance       vs D: C + spice, no trade   t =   -1.34  p = 0.2096
+top10_share  C: B + inheritance       vs D: C + spice, no trade   t =    0.80  p = 0.4445
+population   C: B + inheritance       vs D: C + spice, no trade   t =    4.80  p = 0.0009261
+mean_wealth  C: B + inheritance       vs D: C + spice, no trade   t =   -8.84  p = 8.749e-06
+gini         D: C + spice, no trade   vs E: D + trade             t =   -0.08  p = 0.936
+top10_share  D: C + spice, no trade   vs E: D + trade             t =   -0.46  p = 0.6546
+population   D: C + spice, no trade   vs E: D + trade             t =   -0.93  p = 0.3664
+mean_wealth  D: C + spice, no trade   vs E: D + trade             t =    1.64  p = 0.1217
+
+MAIN-RUN DESCRIPTIVES
+A: Base                n=  67  bottom-50% share=0.269  mean/median=0.92
+B: Repro + death       n=1497  bottom-50% share=0.325  mean/median=1.17
+C: B + inheritance     n=1499  bottom-50% share=0.225  mean/median=1.70
+D: C + spice, no trade n=1219  bottom-50% share=0.200  mean/median=1.63
+E: D + trade           n=1382  bottom-50% share=0.208  mean/median=1.67
+A: Base                peak pop=100 at tick 0; mean price (trade ticks)=nan
+B: Repro + death       peak pop=1588 at tick 220; mean price (trade ticks)=nan
+C: B + inheritance     peak pop=1583 at tick 216; mean price (trade ticks)=nan
+D: C + spice, no trade peak pop=1220 at tick 228; mean price (trade ticks)=nan
+E: D + trade           peak pop=1396 at tick 290; mean price (trade ticks)=1.11
